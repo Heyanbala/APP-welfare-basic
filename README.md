@@ -12,3 +12,13 @@ See the `docs/` folder:
 - `TESTING.md` — recommended testing approach
 
 Open the folder in Android Studio Hedgehog or newer. Min SDK 24, target SDK 34.
+
+## Screenshots
+
+<p>
+  <img src="docs/screenshots/welcome.png" alt="Welcome screen" width="260">
+  &nbsp;&nbsp;
+  <img src="docs/screenshots/sign-in.png" alt="Sign-in screen" width="260">
+</p>
+
+*Welcome screen (left) and sign-in screen (right).*
