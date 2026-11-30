@@ -12,3 +12,5 @@ local.properties
 # Project exclude paths
 /app/build/
 /app/build/intermediates/javac/debug/classes/
+# Android Studio settings (machine-specific)
+.idea/
